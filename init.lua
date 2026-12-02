@@ -5,7 +5,7 @@
 -- Every dictation is saved to ~/upscale-talk/history/ and reachable
 -- via the 🎤 menubar icon (click to copy to clipboard).
 -- Free, local-only Whisper dictation + meeting transcription for macOS.
--- https://github.com/antoineryan-hash/upscale-talk
+-- https://github.com/UpscaleBusinessCoaching/upscale-talk
 -- v0.6.3 - a meeting stop can no longer freeze Hammerspoon (the capture
 --          wrappers let go of hs.task's pipes), fn only counts when the fn
 --          key itself goes down (a paste made while fn was held used to start
@@ -497,7 +497,7 @@ local function refreshMenubar()
       title = "⬆︎  Update available (" .. updateAvailable .. ") - click to copy the command",
       fn = function()
         local cmd = 'bash -c "$(curl -fsSL https://raw.githubusercontent.com/' ..
-                    'antoineryan-hash/upscale-talk/main/install.sh)"'
+                    'UpscaleBusinessCoaching/upscale-talk/main/install.sh)"'
         hs.pasteboard.setContents(cmd)
         hs.alert.show("📋 Copied. Paste it into Terminal and press Enter.", 4)
       end,
@@ -1147,7 +1147,7 @@ local function checkForUpdate()
     if body:find("updates%s*=%s*off") then return end
   end
   hs.http.asyncGet(
-    "https://raw.githubusercontent.com/antoineryan-hash/upscale-talk/main/VERSION",
+    "https://raw.githubusercontent.com/UpscaleBusinessCoaching/upscale-talk/main/VERSION",
     nil,
     function(status, body)
       if status ~= 200 or not body then return end

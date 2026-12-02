@@ -3,7 +3,7 @@
 #
 # Read-only. Prints one block to paste back. Nothing is sent anywhere.
 #
-#   bash -c "$(curl -fsSL https://raw.githubusercontent.com/antoineryan-hash/upscale-talk/main/scripts/doctor.sh)"
+#   bash -c "$(curl -fsSL https://raw.githubusercontent.com/UpscaleBusinessCoaching/upscale-talk/main/scripts/doctor.sh)"
 #
 # This exists because "did the fix land?" has never been answerable. The
 # start-at-login fix shipped on 2026-08-20 to eight people and was confirmed on
@@ -11,7 +11,7 @@
 # evidence: install.sh only lints the plist, then swallows a failed bootstrap.
 set -uo pipefail
 
-RAW="https://raw.githubusercontent.com/antoineryan-hash/upscale-talk/main"
+RAW="https://raw.githubusercontent.com/UpscaleBusinessCoaching/upscale-talk/main"
 CFG="$HOME/.hammerspoon/init.lua"
 DEST="$HOME/upscale-talk"
 LABEL="com.upscale.upscale-talk-autostart"

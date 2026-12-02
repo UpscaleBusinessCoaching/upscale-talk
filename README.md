@@ -18,7 +18,7 @@ Built for the UpScale team. Replaces paid alternatives like VoiceInk Premium ($3
 "Terminal", Enter), paste this, press Enter, and follow the prompts:
 
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/antoineryan-hash/upscale-talk/main/install.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/UpscaleBusinessCoaching/upscale-talk/main/install.sh)"
 ```
 
 That's the whole install (about 5 minutes). If you don't have Homebrew yet, it
@@ -42,7 +42,7 @@ restart, with no error.
 **Is it working?** Paste this to get a short report you can send back:
 
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/antoineryan-hash/upscale-talk/main/scripts/doctor.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/UpscaleBusinessCoaching/upscale-talk/main/scripts/doctor.sh)"
 ```
 
 It reads only. It tells you the version, whether start-at-login is actually
@@ -99,7 +99,7 @@ there (or delete the file) and reload Hammerspoon to stop sharing.
 ## Uninstall
 
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/antoineryan-hash/upscale-talk/main/uninstall.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/UpscaleBusinessCoaching/upscale-talk/main/uninstall.sh)"
 ```
 
 This removes the Hammerspoon config block and the local Whisper model. It does NOT uninstall Hammerspoon, whisper.cpp, or ffmpeg (they may be used by other things on your Mac). Instructions to remove those are printed at the end of the uninstall.

@@ -25,7 +25,7 @@ echo ""
 if [ ! -d "$APP" ]; then
   echo "  ✗ Hammerspoon isn't installed at $APP."
   echo "    That means upscale-talk isn't installed either. Install it first:"
-  echo '    bash -c "$(curl -fsSL https://raw.githubusercontent.com/antoineryan-hash/upscale-talk/main/install.sh)"'
+  echo '    bash -c "$(curl -fsSL https://raw.githubusercontent.com/UpscaleBusinessCoaching/upscale-talk/main/install.sh)"'
   exit 1
 fi
 

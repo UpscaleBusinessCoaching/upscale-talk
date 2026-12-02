@@ -2,7 +2,7 @@
 #
 # upscale-talk one-line installer.
 # Run it with:
-#   bash -c "$(curl -fsSL https://raw.githubusercontent.com/antoineryan-hash/upscale-talk/main/install.sh)"
+#   bash -c "$(curl -fsSL https://raw.githubusercontent.com/UpscaleBusinessCoaching/upscale-talk/main/install.sh)"
 #
 # NOTE: use `bash -c "$(curl ...)"`, NOT `curl ... | bash`. Piping into bash
 # makes the script share stdin with the programs it runs (Homebrew), and brew's
@@ -13,11 +13,11 @@
 # Because this is fetched with curl (not opened from Finder), macOS does NOT
 # quarantine it, so there is no "unverified developer" warning to fight.
 #
-# https://github.com/antoineryan-hash/upscale-talk
+# https://github.com/UpscaleBusinessCoaching/upscale-talk
 #
 set -euo pipefail
 
-RAW="https://raw.githubusercontent.com/antoineryan-hash/upscale-talk/main"
+RAW="https://raw.githubusercontent.com/UpscaleBusinessCoaching/upscale-talk/main"
 
 # When this script runs as `curl ... | bash`, its stdin IS the piped script,
 # not your keyboard. So every interactive prompt reads from /dev/tty instead.
@@ -437,7 +437,7 @@ If something stops working:
     re-open it from /Applications/Hammerspoon.app.
 
 Want to remove it later? Paste this in Terminal:
-  bash -c "$(curl -fsSL https://raw.githubusercontent.com/antoineryan-hash/upscale-talk/main/uninstall.sh)"
+  bash -c "$(curl -fsSL https://raw.githubusercontent.com/UpscaleBusinessCoaching/upscale-talk/main/uninstall.sh)"
 
 You can close this window now.
 ──────────────────────────────────────────────────────────────────

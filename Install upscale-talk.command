@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 #
 # Install upscale-talk - double-clickable from Finder.
-# https://github.com/antoineryan-hash/upscale-talk
+# https://github.com/UpscaleBusinessCoaching/upscale-talk
 #
 # This file is deliberately a thin wrapper around install.sh and nothing else.
 #
@@ -18,7 +18,7 @@
 #
 set -euo pipefail
 
-RAW="https://raw.githubusercontent.com/antoineryan-hash/upscale-talk/main"
+RAW="https://raw.githubusercontent.com/UpscaleBusinessCoaching/upscale-talk/main"
 HERE="$(cd "$(dirname "$0")" && pwd)"
 
 cat <<'BANNER'

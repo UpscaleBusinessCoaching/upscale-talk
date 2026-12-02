@@ -9,7 +9,7 @@
 #
 set -euo pipefail
 
-RAW="https://raw.githubusercontent.com/antoineryan-hash/upscale-talk/main"
+RAW="https://raw.githubusercontent.com/UpscaleBusinessCoaching/upscale-talk/main"
 HERE="$(cd "$(dirname "$0")" && pwd)"
 
 cat <<'BANNER'
